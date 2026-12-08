@@ -1,15 +1,4 @@
-[00:49, 08/12/2026] Tauane Ribeiro: Test Evidence
-
-This folder contains illustrative evidence related to the Quick Transfer testing project.
-
-The materials demonstrate test scenarios involving ICCID transfer validation, connectivity checks, and traffic continuity between a mobile phone and a smartwatch.
-
-Note: All data used in demonstration materials is fictitious. No confidential company information is included.
-[02:02, 08/12/2026] Tauane Ribeiro: PLANO DE TESTE — REGRESSÃO SAP HANA
-
-Projeto 02 | Migração e atualização de ambiente SAP
-
-⸻
+SAP HANA
 
 1. Visão geral do projeto
 
